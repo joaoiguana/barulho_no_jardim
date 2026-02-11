@@ -11,7 +11,7 @@ function Landing() {
           alt="Barulho No Jardim de Inverno Album Cover"
           className="album-cover"
         />
-        <h1 className="album-title">Barulho No Jardim de Inverno</h1>
+        <h1 className="album-title">Barulho No Jardim de Inverno!</h1>
       </div>
     </div>
   );
