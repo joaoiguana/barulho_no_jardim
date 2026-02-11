@@ -1,0 +1,43 @@
+/* Landing.css */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.landing-container {
+  background-color: #f4f4f4;
+  color: #45403e;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.album-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 800px; /* Adjust based on your design */
+}
+
+.album-cover {
+  width: 100%; /* Match the width of the title */
+  max-width: 615px; /* Optional: limit maximum width */
+  height: auto; /* Maintain aspect ratio */
+  object-fit: contain; /* Ensure the entire image is visible */
+  margin-bottom: 20px; /* Space between cover and title */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Optional: add subtle shadow */
+}
+
+.album-title {
+  font-family: 'Kabel Black', sans-serif;
+  font-size: 3rem;
+  text-align: center;
+  font-weight: normal;
+  width: 100%;
+}
